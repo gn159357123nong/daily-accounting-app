@@ -1,0 +1,6 @@
+daily-account-backup-*.json
+daily-account-records-*.csv
+*.csv
+*.log
+.DS_Store
+Thumbs.db
